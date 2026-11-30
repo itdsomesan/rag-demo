@@ -4,7 +4,7 @@ Document question answering with citations, built on **public documents only** (
 
 ## Rules for this repo
 - Code only plus public source documents listed in `SOURCES.md` with URL and date downloaded.
-- No client data, no Reynolds material, no Diana/RTO data, no credentials.
+- No client data, no credentials.
 - Secrets scanning runs on every commit (gitleaks).
 
 ## Status
