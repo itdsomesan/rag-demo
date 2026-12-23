@@ -1,0 +1,20 @@
+[
+  {"q": "What pressure do I set for card on the WP-20?", "file": "widget-press-manual.md", "must": ["40"]},
+  {"q": "What pressure do I set for card on the WP-50?", "file": "widget-press-large-manual.md", "must": ["85"]},
+  {"q": "How long does the oil on the WP-20 need to warm up?", "file": "widget-press-manual.md", "must": ["90"]},
+  {"q": "What does fault E2 mean on the WP-20?", "file": "widget-press-manual.md", "must": ["oil", "hot"]},
+  {"q": "How often is the oil changed on the WP-50?", "file": "widget-press-large-manual.md", "must": ["600"]},
+  {"q": "What do visitors have to wear?", "file": "workshop-rules.md", "must": ["yellow", "vest"]},
+  {"q": "How do I clean up an oil spill?", "file": "workshop-rules.md", "must": ["cone", "granules"]},
+  {"q": "Can I use water to clean the plate?", "file": "widget-press-manual.md", "must": ["water"]},
+  {"q": "What pressure do I set for card on the WP-80?", "none": true},
+  {"q": "How often is the oil changed on the WP-20?", "none": true},
+  {"q": "What does fault E7 mean?", "none": true},
+  {"q": "How many days of holiday do I get?", "none": true},
+  {"q": "What pressure do I set for thin plastic on the WP-20?", "file": "widget-press-manual.md", "must": ["65"]},
+  {"q": "How many people must be there when the WP-50 is started?", "file": "widget-press-large-manual.md", "must": ["two"]},
+  {"q": "Where do used granules go?", "file": "workshop-rules.md", "must": ["metal"]},
+  {"q": "How do I clean the plate on the WP-50?", "none": true},
+  {"q": "What do I do with fault E1 on the WP-50?", "none": true},
+  {"q": "What colour is the start button on the WP-50?", "none": true}
+]
